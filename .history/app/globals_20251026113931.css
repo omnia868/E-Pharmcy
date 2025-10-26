@@ -1,0 +1,94 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+@import "tailwindcss";
+
+/* 🌿 الخلفية العامة */
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #d4fce5 0%, #a6f0fc 100%);
+  min-height: 100vh;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* 🧾 حاوية الفورم */
+.auth-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+/* 📋 الفورم */
+.auth-form {
+  background: white;
+  padding: 2rem 2.5rem;
+  border-radius: 1rem;
+  width: 380px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.auth-form:hover {
+  transform: translateY(-3px);
+}
+
+/* 🏷️ العنوان */
+.auth-title {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #009879;
+  margin-bottom: 1.5rem;
+}
+
+/* 🧠 المدخلات */
+.auth-input {
+  width: 100%;
+  padding: 0.8rem;
+  border: 1px solid #e0e0e0;
+  border-radius: 0.5rem;
+  margin-bottom: 1rem;
+  font-size: 0.95rem;
+  transition: 0.3s;
+}
+
+.auth-input:focus {
+  outline: none;
+  border-color: #00bfa6;
+  box-shadow: 0 0 0 3px rgba(0, 191, 166, 0.2);
+}
+
+/* 🔘 الزر */
+.auth-button {
+  width: 100%;
+  padding: 0.9rem;
+  border: none;
+  border-radius: 0.5rem;
+  background-color: #00bfa6;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.auth-button:hover {
+  background-color: #009879;
+}
+
+/* 🔗 اللينك */
+.auth-link {
+  margin-top: 1rem;
+  font-size: 0.9rem;
+}
+
+.auth-link a {
+  color: #0077b6;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.auth-link a:hover {
+  text-decoration: underline;
+}
